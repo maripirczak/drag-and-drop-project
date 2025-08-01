@@ -10,4 +10,4 @@ A simple interactive **drag-and-drop** game where users arrange numbered tiles i
 - Built with HTML5, CSS3, and JavaScript
   
 ## Preview
-To see the project, click (here)[https://maripirczak.github.io/drag-and-drop-project/]
+To see the project, click [here](https://maripirczak.github.io/drag-and-drop-project/)
